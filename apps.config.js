@@ -29,7 +29,7 @@ const apps = [
     },
     {
         id: "about-siaum",
-        title: "About Saim",
+        title: "About Saium",
         icon: './themes/Yaru/system/user-home.png',
         disabled: false,
         favourite: true,

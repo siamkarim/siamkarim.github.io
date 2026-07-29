@@ -18,6 +18,7 @@ export class AboutSiaum extends Component {
             "about": <About />,
             "education": <Education />,
             "skills": <Skills />,
+            "experience": <Experience />,
             "projects": <Projects />,
             "resume": <Resume />,
         }
@@ -59,12 +60,16 @@ export class AboutSiaum extends Component {
                     <span className=" ml-1 md:ml-2 text-gray-50 ">About Me</span>
                 </div>
                 <div id="education" tabIndex="0" onFocus={this.changeScreen} className={(this.state.active_screen === "education" ? " bg-ub-orange bg-opacity-100 hover:bg-opacity-95" : " hover:bg-gray-50 hover:bg-opacity-5 ") + " w-28 md:w-full md:rounded-none rounded-sm cursor-default outline-none py-1.5 focus:outline-none duration-100 my-0.5 flex justify-start items-center pl-2 md:pl-2.5"}>
-                    <img className=" w-3 md:w-4" alt="saim's education" src="./themes/Yaru/status/education.svg" />
+                    <img className=" w-3 md:w-4" alt="saium's education" src="./themes/Yaru/status/education.svg" />
                     <span className=" ml-1 md:ml-2 text-gray-50 ">Education</span>
                 </div>
                 <div id="skills" tabIndex="0" onFocus={this.changeScreen} className={(this.state.active_screen === "skills" ? " bg-ub-orange bg-opacity-100 hover:bg-opacity-95" : " hover:bg-gray-50 hover:bg-opacity-5 ") + " w-28 md:w-full md:rounded-none rounded-sm cursor-default outline-none py-1.5 focus:outline-none duration-100 my-0.5 flex justify-start items-center pl-2 md:pl-2.5"}>
                     <img className=" w-3 md:w-4" alt="skills" src="./themes/Yaru/status/skills.svg" />
                     <span className=" ml-1 md:ml-2 text-gray-50 ">Skills</span>
+                </div>
+                <div id="experience" tabIndex="0" onFocus={this.changeScreen} className={(this.state.active_screen === "experience" ? " bg-ub-orange bg-opacity-100 hover:bg-opacity-95" : " hover:bg-gray-50 hover:bg-opacity-5 ") + " w-28 md:w-full md:rounded-none rounded-sm cursor-default outline-none py-1.5 focus:outline-none duration-100 my-0.5 flex justify-start items-center pl-2 md:pl-2.5"}>
+                    <img className=" w-3 md:w-4" alt="experience" src="./themes/Yaru/status/experience.svg" />
+                    <span className=" ml-1 md:ml-2 text-gray-50 ">Experience</span>
                 </div>
                 <div id="projects" tabIndex="0" onFocus={this.changeScreen} className={(this.state.active_screen === "projects" ? " bg-ub-orange bg-opacity-100 hover:bg-opacity-95" : " hover:bg-gray-50 hover:bg-opacity-5 ") + " w-28 md:w-full md:rounded-none rounded-sm cursor-default outline-none py-1.5 focus:outline-none duration-100 my-0.5 flex justify-start items-center pl-2 md:pl-2.5"}>
                     <img className=" w-3 md:w-4" alt="projects" src="./themes/Yaru/status/projects.svg" />
@@ -113,8 +118,8 @@ export const displayAboutSiaum = () => {
 function About() {
     return (
         <>
-            <div className="w-20 md:w-28 my-4 bg-white rounded-full">
-                <img className="w-full" src="./images/logos/bitmoji.png" alt="Saium Hossain Logo" />
+            <div className="w-20 md:w-28 my-4 rounded-full overflow-hidden">
+                <img className="w-full" src="./images/logos/saium_logo_orange.png" alt="Saium Hossain Logo" />
             </div>
             <div className=" mt-4 md:mt-8 text-lg md:text-2xl text-center px-1">
                 <div>my name is <span className="font-bold">Saium Hossain</span> ,</div>
@@ -125,7 +130,7 @@ function About() {
                 <div className="bg-white absolute rounded-full p-0.5 md:p-1 top-0 transform -translate-y-1/2 right-0"></div>
             </div>
             <ul className=" mt-4 leading-tight tracking-tight text-sm md:text-base w-5/6 md:w-3/4 emoji-list">
-                <li className=" list-pc">Backend Software Engineer with 4+ years of experience building scalable backend systems using Python, Django, Django REST Framework, and FastAPI. I specialize in ERP, CRM, CMS, and financial software backed by PostgreSQL, Docker, Jenkins, Linux, AWS, and CI/CD. ( Hit me up <a className='text-underline' href='mailto:saimhossain518@gmail.com'><u>@saimhossain518@gmail.com</u></a> )</li>
+                <li className=" list-pc">Backend Software Engineer with 4+ years of experience building scalable backend systems using Python, Django, Django REST Framework, and FastAPI. I specialize in ERP, CRM, CMS, and financial software backed by PostgreSQL, Docker, Jenkins, Linux, AWS, and CI/CD. ( Hit me up <a className='text-underline' href='mailto:saimhossain518@gmail.com'><u>@saimhossain518@gmail.com</u></a> or find me on <a className='text-underline' href='https://www.linkedin.com/in/saium-hossain-289869b3/' target='_blank' rel='noreferrer'><u>LinkedIn</u></a> )</li>
                 <li className=" mt-3 list-building">I design clean architecture and automate business workflows through REST APIs, third-party integrations, and backend services.</li>
                 <li className=" mt-3 list-time">I currently build ERP and student management platforms, integrate external APIs, and deploy production-grade systems with Docker, Jenkins, RabbitMQ, Celery, and AWS.</li>
                 <li className=" mt-3 list-star">I am eager to apply my Python expertise to Odoo ERP development and backend automation for business applications.</li>
@@ -209,16 +214,16 @@ function Skills() {
                 </div>
                 <div className="px-2 flex flex-wrap items-start w-1/2">
                     <div className="flex flex-wrap justify-center items-start w-full mt-2">
-                        <img className=" m-1" src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=ffffff" alt="Saim Django" />
-                        <img className=" m-1" src="https://img.shields.io/badge/DRF-092E20?style=flat&logo=django&logoColor=ffffff" alt="Saim Django REST Framework" />
-                        <img className="m-1" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=ffffff" alt="Saim FastAPI" />
-                        <img className="m-1" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=ffffff" alt="Saim RabbitMQ" />
-                        <img className="m-1" src="https://img.shields.io/badge/Celery-2F9F95?style=flat&logo=celery&logoColor=ffffff" alt="Saim Celery" />
-                        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=ffffff" alt="Saim AWS" className="m-1" />
-                        <img className="m-1" src="https://img.shields.io/badge/Supabase-00F6FF?style=flat&logo=supabase&logoColor=000000" alt="Saim Supabase" />
-                        <img className="m-1" src="https://img.shields.io/badge/PostgreSQL-%23336791?style=flat&logo=postgresql&logoColor=ffffff" alt="Saim PostgreSQL" />
-                        <img className="m-1" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=ffffff" alt="Saim MySQL" />
-                        <img className="m-1" src="https://img.shields.io/badge/MongoDB-%2347A248?style=flat&logo=mongodb&logoColor=ffffff" alt="Saim MongoDB" />
+                        <img className=" m-1" src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=ffffff" alt="Saium Django" />
+                        <img className=" m-1" src="https://img.shields.io/badge/DRF-092E20?style=flat&logo=django&logoColor=ffffff" alt="Saium Django REST Framework" />
+                        <img className="m-1" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=ffffff" alt="Saium FastAPI" />
+                        <img className="m-1" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=ffffff" alt="Saium RabbitMQ" />
+                        <img className="m-1" src="https://img.shields.io/badge/Celery-2F9F95?style=flat&logo=celery&logoColor=ffffff" alt="Saium Celery" />
+                        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=ffffff" alt="Saium AWS" className="m-1" />
+                        <img className="m-1" src="https://img.shields.io/badge/Supabase-00F6FF?style=flat&logo=supabase&logoColor=000000" alt="Saium Supabase" />
+                        <img className="m-1" src="https://img.shields.io/badge/PostgreSQL-%23336791?style=flat&logo=postgresql&logoColor=ffffff" alt="Saium PostgreSQL" />
+                        <img className="m-1" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=ffffff" alt="Saium MySQL" />
+                        <img className="m-1" src="https://img.shields.io/badge/MongoDB-%2347A248?style=flat&logo=mongodb&logoColor=ffffff" alt="Saium MongoDB" />
                     </div>
                 </div>
             </div>
@@ -231,12 +236,86 @@ function Skills() {
     )
 }
 
+function Experience() {
+    const experience_list = [
+        {
+            title: "Backend Software Engineer",
+            company: "MH Global Group",
+            duration: "Feb 2025 – Present",
+            points: [
+                "Develop scalable ERP, CRM, and Student Management systems using FastAPI.",
+                "Designed PostgreSQL database architecture and optimized queries.",
+                "Integrated Facebook Marketing API for campaign automation.",
+                "Developed REST APIs and collaborated with business stakeholders.",
+                "Built frontend modules using Next.js and maintained Git workflow and deployment pipelines.",
+            ],
+        },
+        {
+            title: "Python Django Developer",
+            company: "TechForing Ltd.",
+            duration: "Jan 2023 – Feb 2025",
+            points: [
+                "Developed enterprise CMS, ERP, and financial software.",
+                "Built REST APIs using Django REST Framework.",
+                "Integrated Bitrix24, GitHub, Facebook, Katra, and payment APIs.",
+                "Optimized PostgreSQL/MySQL databases.",
+                "Managed deployments with Docker, Jenkins, RabbitMQ, Celery, AWS, and Cloudflare.",
+            ],
+        },
+        {
+            title: "Python Developer (Freelance)",
+            company: "Remote",
+            duration: "Jan 2022 – Jul 2022",
+            points: [
+                "Developed FastAPI backend services.",
+                "Built SaaS CMS solutions.",
+                "Integrated AI-powered chat services.",
+                "Managed MySQL and MongoDB databases.",
+            ],
+        },
+    ];
+
+    return (
+        <>
+            <div className=" font-medium relative text-2xl mt-2 md:mt-4 mb-4">
+                Work Experience
+                <div className="absolute pt-px bg-white mt-px top-full w-full">
+                    <div className="bg-white absolute rounded-full p-0.5 md:p-1 top-0 transform -translate-y-1/2 left-full"></div>
+                    <div className="bg-white absolute rounded-full p-0.5 md:p-1 top-0 transform -translate-y-1/2 right-full"></div>
+                </div>
+            </div>
+            {
+                experience_list.map((job, index) => {
+                    return (
+                        <div key={index} className="w-full px-4">
+                            <div className="w-full py-1.5 px-2 my-2 border border-gray-50 border-opacity-10 rounded hover:bg-gray-50 hover:bg-opacity-5">
+                                <div className="flex flex-wrap justify-between items-center">
+                                    <div className=" text-base md:text-lg font-bold">{job.title}</div>
+                                    <div className="text-gray-300 font-light text-sm">{job.duration}</div>
+                                </div>
+                                <div className="text-sm text-ubt-gedit-orange mt-0.5">{job.company}</div>
+                                <ul className=" tracking-normal leading-tight text-sm font-light ml-4 mt-1">
+                                    {
+                                        job.points.map((point, pIndex) => {
+                                            return <li key={pIndex} className="list-disc mt-1 text-gray-100">{point}</li>;
+                                        })
+                                    }
+                                </ul>
+                            </div>
+                        </div>
+                    )
+                })
+            }
+        </>
+    )
+}
+
 function Projects() {
     const project_list = [
         {
             name: "ERP & CRM Platform",
             date: "2025",
-            link: "https://github.com/siamkarim/erp-crm-platform",
+            company: true,
             description: [
                 "Built a scalable ERP and CRM backend with Python, Django, and PostgreSQL.",
                 "Implemented RBAC, reporting APIs, workflow automation, and business process modules."
@@ -246,7 +325,7 @@ function Projects() {
         {
             name: "Student Management System",
             date: "2025",
-            link: "https://github.com/siamkarim/student-management-system",
+            company: true,
             description: [
                 "Developed backend architecture and REST APIs using FastAPI and PostgreSQL.",
                 "Delivered admissions, attendance, CRM, and reporting APIs for education operations."
@@ -256,7 +335,7 @@ function Projects() {
         {
             name: "TechForing Client Portal",
             date: "2024",
-            link: "https://github.com/siamkarim/techforing-client-portal",
+            company: true,
             description: [
                 "Created a Django-based client portal with ticketing, notifications, and service workflows.",
                 "Integrated RabbitMQ and Celery for asynchronous processing."
@@ -266,7 +345,7 @@ function Projects() {
         {
             name: "Content Management System",
             date: "2024",
-            link: "https://github.com/siamkarim/content-management-system",
+            company: true,
             description: [
                 "Built a Django CMS with blog workflow, scheduling, and social publishing features.",
                 "Managed MySQL data models and CMS automation."
@@ -302,37 +381,48 @@ function Projects() {
 
             {
                 project_list.map((project, index) => {
-                    const projectNameFromLink = project.link.split('/')
-                    const projectName = projectNameFromLink[projectNameFromLink.length - 1]
-                    return (
-                        <a key={index} href={project.link} target="_blank" rel="noreferrer" className="flex w-full flex-col px-4">
-                            <div className="w-full py-1 px-2 my-2 border border-gray-50 border-opacity-10 rounded hover:bg-gray-50 hover:bg-opacity-5 cursor-pointer">
-                                <div className="flex flex-wrap justify-between items-center">
-                                    <div className='flex justify-center items-center'>
-                                        <div className=" text-base md:text-lg mr-2">{project.name.toLowerCase()}</div>
-                                        <iframe src={`https://ghbtns.com/github-btn.html?user=siamkarim&repo=${projectName}&type=star&count=true`} frameBorder="0" scrolling="0" width="150" height="20" title={project.name.toLowerCase()+"-star"}></iframe>
-                                    </div>
-                                    <div className="text-gray-300 font-light text-sm">{project.date}</div>
-                                </div>
-                                <ul className=" tracking-normal leading-tight text-sm font-light ml-4 mt-1">
+                    const projectName = project.link ? project.link.split('/').pop() : null;
+                    const card = (
+                        <div className={"w-full py-1 px-2 my-2 border border-gray-50 border-opacity-10 rounded hover:bg-gray-50 hover:bg-opacity-5" + (project.link ? " cursor-pointer" : "")}>
+                            <div className="flex flex-wrap justify-between items-center">
+                                <div className='flex justify-center items-center'>
+                                    <div className=" text-base md:text-lg mr-2">{project.name.toLowerCase()}</div>
                                     {
-                                        project.description.map((desc, index) => {
-                                            return <li key={index} className="list-disc mt-1 text-gray-100">{desc}</li>;
-                                        })
+                                        project.link ?
+                                            <iframe src={`https://ghbtns.com/github-btn.html?user=siamkarim&repo=${projectName}&type=star&count=true`} frameBorder="0" scrolling="0" width="150" height="20" title={project.name.toLowerCase() + "-star"}></iframe>
+                                            : null
                                     }
-                                </ul>
-                                <div className="flex flex-wrap items-start justify-start text-xs py-2">
                                     {
-                                        (project.domains ?
-                                            project.domains.map((domain, index) => {
-                                                return <span key={index} className={`px-1.5 py-0.5 w-max border border-${tag_colors[domain]} text-${tag_colors[domain]} m-1 rounded-full`}>{domain}</span>
-                                            })
-
-                                            : null)
+                                        project.company ?
+                                            <span className="px-1.5 py-0.5 text-xs border border-gray-400 text-gray-300 rounded-full">Company Project</span>
+                                            : null
                                     }
                                 </div>
+                                <div className="text-gray-300 font-light text-sm">{project.date}</div>
                             </div>
-                        </a>
+                            <ul className=" tracking-normal leading-tight text-sm font-light ml-4 mt-1">
+                                {
+                                    project.description.map((desc, index) => {
+                                        return <li key={index} className="list-disc mt-1 text-gray-100">{desc}</li>;
+                                    })
+                                }
+                            </ul>
+                            <div className="flex flex-wrap items-start justify-start text-xs py-2">
+                                {
+                                    (project.domains ?
+                                        project.domains.map((domain, index) => {
+                                            return <span key={index} className={`px-1.5 py-0.5 w-max border border-${tag_colors[domain]} text-${tag_colors[domain]} m-1 rounded-full`}>{domain}</span>
+                                        })
+
+                                        : null)
+                                }
+                            </div>
+                        </div>
+                    );
+                    return (
+                        project.link ?
+                            <a key={index} href={project.link} target="_blank" rel="noreferrer" className="flex w-full flex-col px-4">{card}</a>
+                            : <div key={index} className="flex w-full flex-col px-4">{card}</div>
                     )
                 })
             }
@@ -341,6 +431,6 @@ function Projects() {
 }
 function Resume() {
     return (
-        <iframe className="h-full w-full" src="./files/Saim-Hossain-Resume.pdf" title="Saim Hossain resume" frameBorder="0"></iframe>
+        <iframe className="h-full w-full" src="./files/Saium-Hossain-Resume.pdf" title="Saium Hossain resume" frameBorder="0"></iframe>
     )
 }
