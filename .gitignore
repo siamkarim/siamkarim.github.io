@@ -32,4 +32,6 @@ yarn-error.log*
 .env.production.local
 
 # vercel
-.vercelghpages-check/
+.vercel
+
+ghpages-check/

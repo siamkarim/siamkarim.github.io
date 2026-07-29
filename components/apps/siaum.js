@@ -313,6 +313,37 @@ function Experience() {
 function Projects() {
     const project_list = [
         {
+            name: "Trade Copy Platform",
+            date: "2026",
+            link: "https://github.com/siamkarim/trade-copy-back",
+            description: [
+                "SaaS trade copier for MetaTrader 4/5 — a FastAPI backend that relays trade signals from a master terminal to slave terminals in real time, plus a web dashboard API.",
+                "Master and Slave Expert Advisors (MQL4/MQL5) authenticate with per-account tokens, so broker passwords never reach the server.",
+                "Built with Python 3.11, async SQLAlchemy with Alembic, PostgreSQL, Redis, JWT auth, and Docker Compose."
+            ],
+            domains: ["python", "fastapi", "postgresql", "redis", "trading", "docker"]
+        },
+        {
+            name: "Codebase Research Agent",
+            date: "2026",
+            link: "https://github.com/siamkarim/Codebase-Research-Agent",
+            description: [
+                "AI agent behind a Django REST API that answers technical questions about any GitHub repository.",
+                "The agent clones the repo, explores it with tool calling (file listing, code search, file reading), stores structured findings in PostgreSQL, and returns answers with file and line references."
+            ],
+            domains: ["python", "django", "ai", "postgresql"]
+        },
+        {
+            name: "Jersey Number Recognition",
+            date: "2026",
+            link: "https://github.com/siamkarim/jersey-number-recognition",
+            description: [
+                "CNN-GRU deep learning model that recognizes jersey numbers (00–99) from temporal sequences of player bounding-box images.",
+                "Digit-based prediction (tens and units separately) generalizes to numbers never seen during training."
+            ],
+            domains: ["python", "ai", "deep-learning"]
+        },
+        {
             name: "ERP & CRM Platform",
             date: "2025",
             company: true,
@@ -333,6 +364,36 @@ function Projects() {
             domains: ["python", "fastapi", "postgresql", "api"]
         },
         {
+            name: "Facebook Leads Integration",
+            date: "2025",
+            link: "https://github.com/siamkarim/facebook-leads-fastpi",
+            description: [
+                "FastAPI backend integrating the Facebook Marketing API to capture and process ad leads automatically.",
+                "Powers campaign automation with clean, filterable lead APIs."
+            ],
+            domains: ["python", "fastapi", "api", "automation"]
+        },
+        {
+            name: "MQL to NinjaTrader Trade Copier",
+            date: "2024",
+            link: "https://github.com/siamkarim/mql-to-ninja-trade",
+            description: [
+                "Trade copier that replicates orders from MetaTrader (MQL) to the NinjaTrader platform.",
+                "Automates cross-platform trade execution and synchronization for trading workflows."
+            ],
+            domains: ["trading", "automation"]
+        },
+        {
+            name: "Vehicle Allocation System",
+            date: "2024",
+            link: "https://github.com/siamkarim/vehicle_allocation",
+            description: [
+                "FastAPI application for allocating vehicles to employees, with allocation history filterable by employee, vehicle, and date range.",
+                "MongoDB storage with a fully Dockerized deployment."
+            ],
+            domains: ["python", "fastapi", "mongodb", "docker"]
+        },
+        {
             name: "TechForing Client Portal",
             date: "2024",
             company: true,
@@ -351,6 +412,16 @@ function Projects() {
                 "Managed MySQL data models and CMS automation."
             ],
             domains: ["python", "django", "mysql", "cms"]
+        },
+        {
+            name: "Age & Gender Detection",
+            date: "2021",
+            link: "https://github.com/siamkarim/Age_and_Gender_Detection",
+            description: [
+                "Computer vision model that detects faces and predicts age and gender from images.",
+                "Built with Python deep learning tooling in Jupyter notebooks."
+            ],
+            domains: ["python", "ai", "opencv"]
         }
     ];
 
@@ -365,7 +436,15 @@ function Projects() {
         "erp": "indigo-400",
         "crm": "purple-500",
         "cms": "yellow-500",
-        "api": "gray-400"
+        "api": "gray-400",
+        "ai": "pink-400",
+        "deep-learning": "purple-400",
+        "trading": "yellow-400",
+        "automation": "orange-400",
+        "mongodb": "green-500",
+        "docker": "sky-400",
+        "opencv": "red-400",
+        "redis": "red-500"
     }
 
     return (

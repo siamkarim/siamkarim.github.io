@@ -1,6 +1,11 @@
 module.exports = {
   mode: 'jit',
   content: ['./pages/**/*.{js,ts,jsx,tsx}', './components/**/*.{js,ts,jsx,tsx}'],
+  safelist: [
+    'green-200', 'green-500', 'green-600', 'teal-400', 'blue-500', 'blue-600',
+    'orange-400', 'orange-500', 'emerald-500', 'indigo-400', 'purple-400', 'purple-500',
+    'yellow-400', 'yellow-500', 'gray-400', 'pink-400', 'sky-400', 'red-400', 'red-500',
+  ].flatMap((c) => [`border-${c}`, `text-${c}`]),
   theme: {
     backgroundColor: theme => ({
       ...theme('colors'),
