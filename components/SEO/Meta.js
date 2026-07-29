@@ -5,14 +5,14 @@ export default function Meta() {
     return (
         <Head>
            /* Primary Meta Tags */
-            <title>Saim Hossain Portfolio - Computer Engineering Student</title>
+            <title>Saium Hossain Portfolio - Computer Engineering Student</title>
             <meta charSet="utf-8" />
-            <meta name="title" content="Saim Hossain Portfolio - Computer Engineering Student" />
+            <meta name="title" content="Saium Hossain Portfolio - Computer Engineering Student" />
             <meta name="description"
-                content="Saim Hossain's personal portfolio website built with an Ubuntu-inspired theme using Next.js and Tailwind CSS." />
-            <meta name="author" content="Saim Hossain" />
+                content="Saium Hossain's personal portfolio website built with an Ubuntu-inspired theme using Next.js and Tailwind CSS." />
+            <meta name="author" content="Saium Hossain" />
             <meta name="keywords"
-                content="Saim Hossain, portfolio, frontend developer, ubuntu portfolio, Next.js, Tailwind CSS" />
+                content="Saium Hossain, portfolio, frontend developer, ubuntu portfolio, Next.js, Tailwind CSS" />
             <meta name="robots" content="index, follow" />
             <meta httpEquiv="Content-Type" content="text/html; charset=utf-8" />
             <meta name="language" content="English" />
@@ -22,25 +22,25 @@ export default function Meta() {
             /* Search Engine */
             <meta name="image" content="images/logos/fevicon.png" />
             /* Schema.org for Google */
-            <meta itemProp="name" content="Vivek Patel Portfolio - Computer Engineering Student" />
+            <meta itemProp="name" content="Saium Hossain Portfolio - Backend Software Engineer" />
             <meta itemProp="description"
-                content="Vivek Patel's (vivek9patel) Personal Portfolio Website. Made with Ubuntu 20.4 (Linux) theme by Next.js and Tailwind CSS." />
+                content="Saium Hossain's Personal Portfolio Website. Built with an Ubuntu-inspired theme using Next.js and Tailwind CSS." />
             <meta itemProp="image" content="images/logos/fevicon.png" />
             /* Twitter */
             <meta name="twitter:card" content="summary" />
-            <meta name="twitter:title" content="Saim Hossain Portfolio - Computer Engineering Student" />
+            <meta name="twitter:title" content="Saium Hossain Portfolio - Computer Engineering Student" />
             <meta name="twitter:description"
-                content="Saim Hossain's personal portfolio website built with an Ubuntu-inspired theme using Next.js and Tailwind CSS." />
+                content="Saium Hossain's personal portfolio website built with an Ubuntu-inspired theme using Next.js and Tailwind CSS." />
             <meta name="twitter:site" content="siamkarim" />
             <meta name="twitter:creator" content="siamkarim" />
             <meta name="twitter:image:src" content="images/logos/logo_1024.png" />
             /* Open Graph general (Facebook, Pinterest & Google+) */
-            <meta name="og:title" content="Saim Hossain Portfolio - Computer Engineering Student" />
+            <meta name="og:title" content="Saium Hossain Portfolio - Computer Engineering Student" />
             <meta name="og:description"
-                content="Saim Hossain's personal portfolio website built with an Ubuntu-inspired theme using Next.js and Tailwind CSS." />
+                content="Saium Hossain's personal portfolio website built with an Ubuntu-inspired theme using Next.js and Tailwind CSS." />
             <meta name="og:image" content="images/logos/logo_1200.png" />
             <meta name="og:url" content="http://localhost:3000/" />
-            <meta name="og:site_name" content="Saim Hossain Personal Portfolio" />
+            <meta name="og:site_name" content="Saium Hossain Personal Portfolio" />
             <meta name="og:locale" content="en_IN" />
             <meta name="og:type" content="website" />
 
