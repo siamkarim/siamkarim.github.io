@@ -313,6 +313,28 @@ function Experience() {
 function Projects() {
     const project_list = [
         {
+            name: "Marketing Integration Platform (mieMarketing)",
+            date: "2026",
+            company: true,
+            description: [
+                "Scalable FastAPI platform integrating third-party marketing APIs — Facebook (pages, lead forms, ad leads), Gmail, Google Calendar, Google Ads, and HubSpot CRM.",
+                "OAuth-based authentication with multi-account support per platform, automated lead data collection and storage, and Redis caching for access tokens.",
+                "Async REST API with SQLAlchemy models, Alembic migrations on PostgreSQL, and Dockerized deployment."
+            ],
+            domains: ["python", "fastapi", "marketing", "hubspot", "google-ads", "redis", "automation"]
+        },
+        {
+            name: "UK Course Data Scraping Platform",
+            date: "2026",
+            company: true,
+            description: [
+                "Python scraping workspace with 80+ scrapers that collected 27,000+ courses from 78 UK universities and 1,800+ pathway programmes across 8 providers.",
+                "Normalizes every course into a consistent 17-field schema (fees, entry requirements, IELTS, UCAS codes, deadlines), exports JSON/CSV, and bulk-upserts into PostgreSQL with URL-based deduplication.",
+                "Uses Playwright for JS-heavy sites and async curl_cffi/aiohttp with BeautifulSoup, sitemap and search-API discovery, plus JSON-LD parsing for hydrated React pages."
+            ],
+            domains: ["python", "scraping", "playwright", "postgresql", "automation"]
+        },
+        {
             name: "Trade Copy Platform",
             date: "2026",
             link: "https://github.com/siamkarim/trade-copy-back",
@@ -444,7 +466,12 @@ function Projects() {
         "mongodb": "green-500",
         "docker": "sky-400",
         "opencv": "red-400",
-        "redis": "red-500"
+        "redis": "red-500",
+        "marketing": "rose-400",
+        "hubspot": "orange-600",
+        "google-ads": "blue-400",
+        "scraping": "cyan-400",
+        "playwright": "violet-400"
     }
 
     return (

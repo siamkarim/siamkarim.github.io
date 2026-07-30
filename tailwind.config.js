@@ -5,6 +5,7 @@ module.exports = {
     'green-200', 'green-500', 'green-600', 'teal-400', 'blue-500', 'blue-600',
     'orange-400', 'orange-500', 'emerald-500', 'indigo-400', 'purple-400', 'purple-500',
     'yellow-400', 'yellow-500', 'gray-400', 'pink-400', 'sky-400', 'red-400', 'red-500',
+    'rose-400', 'orange-600', 'blue-400', 'cyan-400', 'violet-400',
   ].flatMap((c) => [`border-${c}`, `text-${c}`]),
   theme: {
     backgroundColor: theme => ({
